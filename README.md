@@ -4,6 +4,8 @@
 
 主要功能是识别其他应用当前播放的音乐歌曲，在应用主页或者悬浮窗上显示歌词。
 
+因需求小众，小更新太多，所以不会频繁提交到github，如果你需要最新版本，可以在[TG频道](https://t.me/RwkkJgbyl)获取。
+
 ## 项目说明
 
 本人看不懂代码，修bug和新增功能全靠AI，所以怕有风险请不要使用。
@@ -14,8 +16,6 @@
 最后查找如何实现状态栏歌词时，发现[Capsulyric](https://github.com/FrancoGiudans/Capsulyric)和[桌面歌词](https://github.com/LuoH-AN/lyrics-android)的优秀项目，根据两个项目新增了在线搜索歌词的功能，并根据[桌面歌词](https://github.com/LuoH-AN/lyrics-android)重构了主页歌词页面。
 
 修改代码时，请遵循使用项目的各自许可。
-
-### [TG频道](https://t.me/RwkkJgbyl)
 
 ## 常见问题
 参考 [Tcrrrry/desktop-lyrics](https://github.com/tcrrry/desktop-lyrics)的README编写而来。
